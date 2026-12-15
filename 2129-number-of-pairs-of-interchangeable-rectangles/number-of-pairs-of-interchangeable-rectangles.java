@@ -1,15 +1,17 @@
 class Solution {
     public long interchangeableRectangles(int[][] rectangles) {
-        long count=0;
-        HashMap<Double,Integer> map=new HashMap<>();
         int n=rectangles.length;
+        long count=0;
+        HashMap <Double,Integer>map=new HashMap<>();
         for(int i=0;i<n;i++){
-            double ratio=(double)rectangles[i][0]/rectangles[i][1];
-            if(map.containsKey(ratio)){
-                count+=map.get(ratio);
+             double ratio1=(double)rectangles[i][0]/rectangles[i][1];
+            if(map.containsKey(ratio1)){
+                count+=map.get(ratio1);
             }
-            map.put(ratio,map.getOrDefault(ratio,0)+1);
+            map.put(ratio1,map.getOrDefault(ratio1,0)+1);
         }
-        return count;
-    }
+
+    
+    return count;
+}
 }
