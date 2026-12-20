@@ -1,11 +1,13 @@
 class Solution {
-    public int maxProfit(int[] prices) {
-        int n=prices.length;
-        int count=0;
-        for(int i=0;i<n-1;i++){
-        if(prices[i]>prices[i+1])continue;
-        count+=prices[i+1]-prices[i];
-    }
-    return count;
+    public int maxProfit(int[] nums) {
+      int n=nums.length;
+      int count=0;
+      for(int i=0;i<n-1;i++){
+        if(nums[i]<nums[i+1]){
+            count+=nums[i+1]-nums[i];
+        }
+      }
+     
+      return count;
     }
 }
